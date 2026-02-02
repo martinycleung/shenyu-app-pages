@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oraculum Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .logo {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            color: #f5d742;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            color: #a0a0a0;
+            font-size: 1.1em;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            color: #1a1a2e;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+            border-bottom: 2px solid #f5d742;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #16213e;
+            margin: 20px 0 10px 0;
+            font-size: 1.2em;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: #555;
+        }
+
+        .contact-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .contact-info a {
+            color: #0f3460;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .faq-item {
+            margin-bottom: 25px;
+        }
+
+        .faq-question {
+            font-weight: 600;
+            color: #1a1a2e;
+            margin-bottom: 8px;
+        }
+
+        .faq-answer {
+            color: #666;
+            padding-left: 15px;
+            border-left: 3px solid #f5d742;
+        }
+
+        footer {
+            text-align: center;
+            color: #a0a0a0;
+            margin-top: 50px;
+            padding: 20px;
+        }
+
+        footer a {
+            color: #f5d742;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.8em;
+            }
+
+            .card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🔮</div>
+            <h1>Oraculum Support</h1>
+            <p class="tagline">Your Personal Metaphysics Consultant</p>
+        </header>
+
+        <div class="card">
+            <h2>About Oraculum</h2>
+            <p>Oraculum (神諭) is a professional-grade auspicious date selection app based on traditional Chinese metaphysics, specifically Ba Zi (八字) Four Pillars astrology. The app helps you find optimal dates for important life events using astronomically-precise calculations.</p>
+
+            <h3>Key Features</h3>
+            <ul>
+                <li>Complete Ba Zi chart calculation with True Solar Time correction</li>
+                <li>Advanced utility-based scoring algorithm</li>
+                <li>Date selection for 30+ activity types</li>
+                <li>Group selection for multiple family members</li>
+                <li>Multi-language support (English, Simplified Chinese, Traditional Chinese)</li>
+                <li>Privacy-first local data storage</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <p class="faq-question">What is Ba Zi date selection?</p>
+                <p class="faq-answer">Ba Zi (八字) date selection, also known as 择日 (Zeri), is a traditional Chinese practice of choosing auspicious dates for important activities based on the cosmic energy configuration of specific days and how they interact with your personal birth chart.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-question">How accurate is the date calculation?</p>
+                <p class="faq-answer">Oraculum uses VSOP87 astronomical theory for precise solar longitude calculations and Julian Day calculations for day pillars. The app also applies True Solar Time corrections based on your birth location for maximum accuracy.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-question">Why do I need to enter my birth information?</p>
+                <p class="faq-answer">Your birth date, time, and location are used to calculate your personal Ba Zi chart, which determines your Day Master and Useful God (喜用神). This enables personalized date recommendations based on how cosmic energies interact with your specific chart.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-question">Is my data secure?</p>
+                <p class="faq-answer">Yes. All your personal data is stored locally on your device using Apple's secure SwiftData framework. We do not collect, transmit, or store any of your personal information on external servers.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-question">What does "Year Breaker" mean?</p>
+                <p class="faq-answer">Year Breaker (岁破) occurs when the day's Earthly Branch directly clashes with the annual branch. For constructive activities like signing contracts, this energy creates instability. However, for destructive activities like demolition, it provides strong clearing energy.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Contact Support</h2>
+            <p>We're here to help! If you have questions, feedback, or encounter any issues with Oraculum, please reach out to us.</p>
+
+            <div class="contact-info">
+                <p><strong>Email:</strong> <a href="mailto:shenyu.app.support@gmail.com">shenyu.app.support@gmail.com</a></p>
+                <p><strong>Response Time:</strong> We typically respond within 24-48 hours.</p>
+            </div>
+
+            <h3>When Contacting Support, Please Include:</h3>
+            <ul>
+                <li>Your device model and iOS version</li>
+                <li>App version (found in Settings > About)</li>
+                <li>A detailed description of the issue</li>
+                <li>Screenshots if applicable</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>App Information</h2>
+            <p><strong>App Name:</strong> Oraculum (神諭)</p>
+            <p><strong>Developer:</strong> Shenyu App</p>
+            <p><strong>Category:</strong> Lifestyle / Utilities</p>
+            <p><strong>Compatibility:</strong> iOS 17.0 or later</p>
+        </div>
+
+        <footer>
+            <p>&copy; 2024-2026 Shenyu App. All rights reserved.</p>
+            <p><a href="privacy.html">Privacy Policy</a></p>
+        </footer>
+    </div>
+</body>
+</html>

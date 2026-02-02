@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oraculum - Your Personal Metaphysics Consultant</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding-top: 40px;
+        }
+
+        .logo {
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        h1 {
+            color: #f5d742;
+            font-size: 3em;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+
+        .chinese-name {
+            color: #a0a0a0;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+
+        .tagline {
+            color: #e0e0e0;
+            font-size: 1.3em;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .hero-section {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .app-badge {
+            display: inline-block;
+            margin-top: 30px;
+        }
+
+        .app-badge img {
+            height: 50px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            color: #1a1a2e;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .feature-card p {
+            color: #666;
+            font-size: 0.95em;
+        }
+
+        .cta-section {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 50px 30px;
+            margin-bottom: 60px;
+        }
+
+        .cta-section h2 {
+            color: #f5d742;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            color: #e0e0e0;
+            font-size: 1.1em;
+            margin-bottom: 30px;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .links a {
+            color: #f5d742;
+            text-decoration: none;
+            font-size: 1.1em;
+            padding: 12px 30px;
+            border: 2px solid #f5d742;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .links a:hover {
+            background: #f5d742;
+            color: #1a1a2e;
+        }
+
+        footer {
+            text-align: center;
+            color: #a0a0a0;
+            padding: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        footer a {
+            color: #f5d742;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .chinese-name {
+                font-size: 1.4em;
+            }
+
+            .logo {
+                font-size: 60px;
+            }
+
+            .links {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .links a {
+                width: 200px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🔮</div>
+            <h1>Oraculum</h1>
+            <p class="chinese-name">神諭</p>
+            <p class="tagline">Your Personal Metaphysics Consultant for Auspicious Date Selection</p>
+        </header>
+
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">📅</div>
+                <h3>Precision Date Selection</h3>
+                <p>Find the optimal dates for important life events using astronomically-precise Ba Zi calculations.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🧮</div>
+                <h3>Personal Ba Zi Chart</h3>
+                <p>Get your complete Four Pillars chart with Day Master, Useful God, and Luck Pillar analysis.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">👨‍👩‍👧‍👦</div>
+                <h3>Family Office</h3>
+                <p>Find dates that work well for multiple family members with group selection feature.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>30+ Activity Types</h3>
+                <p>From contracts and marriage to travel and medical procedures - get tailored recommendations.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Privacy First</h3>
+                <p>All data stays on your device. No accounts, no cloud, no tracking.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🌏</div>
+                <h3>Multilingual</h3>
+                <p>Available in English, Simplified Chinese, and Traditional Chinese.</p>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h2>Make Every Day Count</h2>
+            <p>Whether you're signing a contract, planning a wedding, or scheduling surgery - timing matters.</p>
+            <div class="links">
+                <a href="support.html">Support</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2024-2026 Shenyu App. All rights reserved.</p>
+            <p>
+                <a href="support.html">Support</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="mailto:shenyu.app.support@gmail.com">Contact</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
